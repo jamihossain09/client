@@ -2,7 +2,7 @@
 
 **FreshNess** is a modern, high-performance grocery e-commerce solution designed for seamless online shopping. It features a robust multi-role management system (**Admin, Manager, and User**) with real-time data visualization and secure payment integration.
 
-🔗 **Live Demo:** [https://fresh-ness.vercel.app/](https://fresh-ness.vercel.app/)
+🔗 **Live Demo:** https://marvelous-pudding-889dee.netlify.app/
 
 ---
 
